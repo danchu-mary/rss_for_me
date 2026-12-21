@@ -1,0 +1,1 @@
+"""FeedHub collector-worker package."""
